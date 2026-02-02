@@ -1,0 +1,3 @@
+# Keep scripts but ignore local artifacts
+scripts/*.log
+.DS_Store
